@@ -1,0 +1,8 @@
+{
+  "name": "beagle",
+  "version": "1.5.31",
+  "description": "How Claude works on a law firm's matters through Beagle's tools: research and citing, the matter's summary, tasks, contacts, email, and drafting Word documents with tracked changes.",
+  "author": {
+    "name": "Beagle"
+  }
+}
