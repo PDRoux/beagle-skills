@@ -16,6 +16,8 @@ firm's matters on the user's own computer, through Beagle's tools for Claude Des
    `PDRoux/beagle-skills`.
 3. Add the **beagle** plugin.
 
+In Claude Code: `/plugin install beagle --marketplace PDRoux/beagle-skills`.
+
 The skills need Beagle running and connected to Claude Desktop (Beagle's **Settings → Advanced
 settings → Claude Desktop → Connect Claude Desktop**).
 

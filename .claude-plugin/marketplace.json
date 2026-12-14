@@ -1,5 +1,6 @@
 {
   "name": "beagle",
+  "description": "Beagle's skills for Claude.",
   "owner": {
     "name": "Beagle"
   },
